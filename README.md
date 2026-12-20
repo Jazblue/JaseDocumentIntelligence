@@ -8,6 +8,22 @@ Jase Document Intelligence uses **Azure AI Document Intelligence** and its prebu
 
 This project demonstrates practical integration between Azure AI services, a Python application, and the Google Sheets API.
 
+## Screenshots
+
+The screenshots below show the application workflow, from invoice processing through to saving the extracted data.
+
+### 1. Invoice processing interface
+
+![Jase Document Intelligence application interface](jase1document.PNG)
+
+### 2. Extracted invoice information
+
+![Extracted invoice details for review](jase2document.PNG)
+
+### 3. Google Sheets integration
+
+![Confirmed invoice record in Google Sheets](jase3documentgooglesheets.PNG)
+
 ## Features
 
 - Upload PDF, JPG, JPEG and PNG invoices.
@@ -50,7 +66,7 @@ Windows PowerShell:
 
 ```powershell
 python -m venv venv
-.\venv\Scripts\Activate.ps1
+.\\venv\\Scripts\\Activate.ps1
 ```
 
 ### 3. Install the Python dependencies
