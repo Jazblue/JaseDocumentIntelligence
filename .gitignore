@@ -1,0 +1,22 @@
+# Google credentials
+credentials/
+# Python secrets
+.env
+*.key
+# Python virtual environment
+venv/
+# Python cache
+__pycache__/
+*.pyc
+# Local invoice data
+invoices.csv
+.env.*
+.streamlit/secrets.toml
+# Private test invoices
+*.pdf
+*.jpg
+*.jpeg
+*.png
+# Additional secrets
+.env.*
+.streamlit/secrets.toml
