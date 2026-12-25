@@ -16,6 +16,9 @@ SPREADSHEET_ID = "1RoZCP3MXG3i__b5IY_GATpH_F-OmFJJtymSB6To3Q4M"
 
 def connect_google_sheets():
     credentials = None
+    token_dir = os.path.dirname("credentials/google_token.json")
+    if token_dir and not os.path.exists(token_dir):
+        os.makedirs(token_dir, exist_ok=True)
     token_file = "credentials/google_token.json"
     client_file = "credentials/google_credentials.json"
 

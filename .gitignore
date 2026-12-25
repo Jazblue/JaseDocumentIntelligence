@@ -17,6 +17,3 @@ invoices.csv
 *.jpg
 *.jpeg
 *.png
-# Additional secrets
-.env.*
-.streamlit/secrets.toml
